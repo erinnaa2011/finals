@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preschool Programs | Learnify</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.webp" alt="logo" width="150px" />
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" class="form-control" placeholder='Search "preschool programs"' id="searchInput" />
+        </div>
+
+        <div class="d-flex align-items-center d-lg-none ms-auto me-3">
+          <a href="#" class="login-link">Log In</a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav nav-links ms-lg-auto me-lg-0 mt-3 mt-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Subjects</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="math-games.html">Math</a></li>
+               
+                <li><a class="dropdown-item" href="computer-science.html">Computer Science</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Grades</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="preschool.html">Preschool</a></li>
+                <li><a class="dropdown-item" href="grade-1.html">Grade 1</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Worksheets</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="worksheets.html">Printable Worksheets</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="personality-test.html">Personality Test</a></li>
+            <li class="nav-item"><a class="nav-link" href="teachers-staff.html">Teachers & Staff</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Preschool Gallery + Enrollment Section -->
+  <section class="preschool-world-section" id="preschool">
+    <div class="container">
+
+      <div class="preschool-intro">
+        <span class="small-label">Preschool activities</span>
+        <h2>A gentle start to learning</h2>
+        <p>
+          A warm and playful space where preschool children learn through stories,
+          colors, songs, movement, sensory play, and simple discovery activities.
+        </p>
+      </div>
+
+      <div class="preschool-world-layout">
+
+        <!-- LEFT SPECIAL PHOTO AREA -->
+        <div class="preschool-photo-world">
+
+          <div class="soft-shape shape-one"></div>
+          <div class="soft-shape shape-two"></div>
+          <div class="soft-shape shape-three"></div>
+
+          <div class="main-preschool-photo">
+            <img 
+              id="preschoolMainImage"
+              src="images/preschool-main.jpg" 
+              alt="Preschool children learning through play"
+            >
+
+            <div class="preschool-photo-caption">
+              <span id="preschoolCategory">Creative Play</span>
+              <h3 id="preschoolTitle">Learning with colors, stories, and joy</h3>
+              <p id="preschoolText">
+                Children build confidence through simple activities that feel like play.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT IMAGE CHOOSER -->
+        <div class="preschool-activity-panel">
+
+          <h3>Choose a learning moment</h3>
+          <p>
+            Tap an activity to see how preschool children explore, imagine, and learn.
+          </p>
+
+          <div class="preschool-photo-list">
+
+            <button 
+              class="preschool-thumb active"
+              data-image="images/preschool-main.jpg"
+              data-category="Creative Play"
+              data-title="Learning with colors, stories, and joy"
+              data-text="Children build confidence through simple activities that feel like play."
+            >
+              <img src="images/preschool-main.jpg" alt="Creative preschool play">
+              <span>Creative Play</span>
+            </button>
+
+            <button 
+              class="preschool-thumb"
+              data-image="images/preschool-storytime.jpg"
+              data-category="Story Time"
+              data-title="Little stories, big imagination"
+              data-text="Story time helps children listen, speak, imagine, and understand simple ideas."
+            >
+              <img src="images/preschool-storytime.jpg" alt="Preschool story time">
+              <span>Story Time</span>
+            </button>
+
+            <button 
+              class="preschool-thumb"
+              data-image="images/preschool-sensory.jpg"
+              data-category="Sensory Play"
+              data-title="Touch, explore, and discover"
+              data-text="Sensory activities help children learn through texture, color, sound, and movement."
+            >
+              <img src="images/preschool-sensory.jpg" alt="Preschool sensory play">
+              <span>Sensory Play</span>
+            </button>
+
+            <button 
+              class="preschool-thumb"
+              data-image="images/preschool-music.jpg"
+              data-category="Music & Movement"
+              data-title="Learning through rhythm and movement"
+              data-text="Songs, dance, and simple actions help children remember words, sounds, and patterns."
+            >
+              <img src="images/preschool-music.jpg" alt="Preschool music activity">
+              <span>Music</span>
+            </button>
+
+            <button 
+              class="preschool-thumb"
+              data-image="images/preschool-art.jpg"
+              data-category="Art Activity"
+              data-title="Small hands, creative ideas"
+              data-text="Drawing, painting, and crafting help children express feelings and practice fine motor skills."
+            >
+              <img src="images/preschool-art.jpg" alt="Preschool art activity">
+              <span>Art</span>
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- LITTLE LEARNING JOURNEY -->
+      <div class="preschool-journey">
+
+        <div class="journey-line"></div>
+
+        <div class="journey-step">
+          <div class="journey-dot">
+            <i class="bi bi-heart"></i>
+          </div>
+          <span>Feel safe</span>
+        </div>
+
+        <div class="journey-step">
+          <div class="journey-dot">
+            <i class="bi bi-chat-dots"></i>
+          </div>
+          <span>Use words</span>
+        </div>
+
+        <div class="journey-step">
+          <div class="journey-dot">
+            <i class="bi bi-palette"></i>
+          </div>
+          <span>Create</span>
+        </div>
+
+        <div class="journey-step">
+          <div class="journey-dot">
+            <i class="bi bi-stars"></i>
+          </div>
+          <span>Discover</span>
+        </div>
+
+        <div class="journey-step">
+          <div class="journey-dot">
+            <i class="bi bi-people"></i>
+          </div>
+          <span>Make friends</span>
+        </div>
+
+      </div>
+
+      <!-- ENROLLMENT AREA -->
+      <div class="preschool-enroll">
+        <div>
+          <span>Preschool enrollment</span>
+          <h3>Give your child a happy first step into learning</h3>
+          <p>
+            Enroll your child in playful preschool activities made for early learning,
+            social growth, creativity, and confidence.
+          </p>
+        </div>
+
+        <a href="#" class="btn btn-main">Enroll in preschool</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5 justify-content-center">
+          <div class="col-lg-3 col-sm-6">
+            <h5>Educational Tools</h5>
+            <a href="index.html#library">Learning Library</a>
+            <a href="#">Worksheets</a>
+            <a href="math-games.html">Games</a>
+            <a href="#">Interactive Worksheets</a>
+            <a href="#">Worksheet Generator</a>
+            <a href="#">Lesson Plans</a>
+            <a href="#">Common Core Resources</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Support</h5>
+            <a href="#">Help center</a>
+            <a href="#">Pricing</a>
+            <a href="index.html#schools">Learnify  For Schools</a>
+            <a href="teachers-staff.html">Teachers & Staff</a>
+            <a href="#">Get a Quote</a>
+            <a href="#">Give Gift</a>
+            <a href="#">Redeem Gift</a>
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Connect</h5>
+            <a href="#">Blog</a>
+            <a href="#">Tell us what you think</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>About</h5>
+            <a href="#">Company</a>
+            <a href="#">Careers</a>
+            <a href="#">Affiliate Program</a>
+            <a href="#">Press</a>
+            <a href="#">Reviews</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="socials">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+        <a href="#"><i class="bi bi-pinterest"></i></a>
+      </div>
+
+      <div class="partners">
+        <div class="partner"><strong>IXL</strong><small>Personalized learning</small></div>
+        <div class="partner"><strong>Rosetta Stone</strong><small>Language learning</small></div>
+        <div class="partner"><strong>Wyzant</strong><small>Tutors for students</small></div>
+        <div class="partner"><strong>Vocabulary</strong><small>English vocabulary</small></div>
+        <div class="partner"><strong>ABCya</strong><small>Fun games for kids</small></div>
+        <div class="partner"><strong>Dictionary</strong><small>Words and learning</small></div>
+      </div>
+
+      <div>Copyright © 2026 Learnify, Inc. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const searchInput = document.getElementById("searchInput");
+
+    searchInput.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        if (searchInput.value.trim() === "") {
+          alert("Please type a preschool topic to search.");
+        } else {
+          alert("Searching for: " + searchInput.value);
+        }
+      }
+    });
+  </script>
+
+
+  <script>
+    const preschoolMainImage = document.getElementById("preschoolMainImage");
+    const preschoolCategory = document.getElementById("preschoolCategory");
+    const preschoolTitle = document.getElementById("preschoolTitle");
+    const preschoolText = document.getElementById("preschoolText");
+    const preschoolThumbs = document.querySelectorAll(".preschool-thumb");
+
+    preschoolThumbs.forEach(function (thumb) {
+      thumb.addEventListener("click", function () {
+        const image = thumb.getAttribute("data-image");
+        const category = thumb.getAttribute("data-category");
+        const title = thumb.getAttribute("data-title");
+        const text = thumb.getAttribute("data-text");
+
+        preschoolMainImage.style.opacity = "0";
+
+        setTimeout(function () {
+          preschoolMainImage.src = image;
+          preschoolCategory.textContent = category;
+          preschoolTitle.textContent = title;
+          preschoolText.textContent = text;
+          preschoolMainImage.style.opacity = "1";
+        }, 180);
+
+        preschoolThumbs.forEach(function (item) {
+          item.classList.remove("active");
+        });
+
+        thumb.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>

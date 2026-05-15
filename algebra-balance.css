@@ -1,0 +1,591 @@
+/* ALGEBRA BALANCE GAME */
+
+:root {
+  --teal: #14c4c8;
+  --teal-dark: #08a5ad;
+  --blue: #5b74c9;
+  --blue-dark: #4c63b4;
+  --pink: #ffdcd2;
+  --yellow: #ffd91a;
+  --green: #7bd142;
+  --text: #454545;
+}
+
+body {
+  font-family: "Nunito", Arial, sans-serif;
+  color: var(--text);
+}
+
+.btn-main {
+  background: var(--blue);
+  color: white;
+  border-radius: 999px;
+  padding: 13px 34px;
+  font-weight: 900;
+  border: none;
+  box-shadow: 0 4px 0 rgba(0,0,0,0.12);
+}
+
+.btn-main:hover {
+  background: var(--blue-dark);
+  color: white;
+}
+
+.btn-light-outline {
+  background: white;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+  border-radius: 999px;
+  padding: 12px 30px;
+  font-weight: 900;
+}
+
+.btn-light-outline:hover {
+  background: #eef2ff;
+  color: var(--blue);
+}
+
+.algebra-game-page {
+  min-height: 100vh;
+  padding: 35px 0 80px;
+  background: linear-gradient(180deg, #ffffff 0%, #e8fbff 100%);
+}
+
+.small-label {
+  display: inline-block;
+  background: #fff;
+  color: var(--teal);
+  font-weight: 900;
+  padding: 8px 18px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* HERO */
+
+.algebra-game-hero {
+  background: linear-gradient(135deg, #e8fbff 0%, #fff7d7 100%);
+  border-radius: 38px;
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.algebra-game-hero::before {
+  content: "";
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  background: var(--pink);
+  border-radius: 50%;
+  right: -90px;
+  top: -90px;
+}
+
+.algebra-game-intro {
+  position: relative;
+  z-index: 2;
+}
+
+.algebra-game-intro h1 {
+  font-size: clamp(2.5rem, 5vw, 4.3rem);
+  font-weight: 900;
+  color: #3f3f3f;
+  margin: 16px 0;
+}
+
+.algebra-game-intro p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #555;
+  line-height: 1.5;
+  max-width: 620px;
+  margin-bottom: 26px;
+}
+
+.game-settings {
+  margin-bottom: 24px;
+}
+
+.game-settings label {
+  display: block;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.game-settings select {
+  width: 100%;
+  max-width: 390px;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 18px;
+  font-weight: 800;
+  color: #555;
+  background: white;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* HERO VISUAL */
+
+.algebra-hero-visual {
+  position: relative;
+  min-height: 340px;
+  z-index: 2;
+}
+
+.hero-scale {
+  position: absolute;
+  width: 360px;
+  height: 260px;
+  right: 25px;
+  top: 45px;
+}
+
+.scale-beam {
+  position: absolute;
+  width: 300px;
+  height: 14px;
+  background: var(--blue);
+  top: 70px;
+  left: 30px;
+  border-radius: 999px;
+  transform: rotate(-4deg);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+.scale-stand {
+  position: absolute;
+  width: 18px;
+  height: 150px;
+  background: var(--blue);
+  top: 75px;
+  left: 171px;
+  border-radius: 999px;
+}
+
+.scale-base {
+  position: absolute;
+  width: 160px;
+  height: 28px;
+  background: var(--blue);
+  left: 100px;
+  bottom: 20px;
+  border-radius: 999px;
+}
+
+.hero-pan {
+  position: absolute;
+  width: 125px;
+  height: 75px;
+  background: white;
+  border: 5px solid var(--teal);
+  border-radius: 0 0 60px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 900;
+  color: #333;
+  font-size: 1.4rem;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+}
+
+.hero-pan-left {
+  left: 0;
+  top: 105px;
+}
+
+.hero-pan-right {
+  right: 0;
+  top: 86px;
+}
+
+.floating-number {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  background: white;
+  color: var(--blue);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 900;
+  font-size: 2rem;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+  animation: floatNumber 3s ease-in-out infinite;
+}
+
+.num-one {
+  left: 45px;
+  top: 45px;
+}
+
+.num-two {
+  right: 60px;
+  bottom: 40px;
+  animation-delay: 0.4s;
+}
+
+.num-three {
+  left: 115px;
+  bottom: 35px;
+  animation-delay: 0.8s;
+}
+
+/* BOARD */
+
+.algebra-board-section {
+  display: none;
+  margin-top: 55px;
+  background: white;
+  border-radius: 34px;
+  padding: 36px;
+  box-shadow: 0 14px 32px rgba(20, 196, 200, 0.10);
+  border: 1px solid #d6eeee;
+}
+
+/* EQUATION */
+
+.equation-box {
+  text-align: center;
+  background: linear-gradient(135deg, #ffdcd2 0%, #e8fbff 100%);
+  border-radius: 28px;
+  padding: 28px 20px;
+  margin-bottom: 30px;
+}
+
+.equation-box span {
+  color: var(--blue);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.equation-box h2 {
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  font-weight: 900;
+  color: #333;
+  margin: 8px 0 0;
+}
+
+.equation-box p {
+  margin: 8px 0 0;
+  font-weight: 900;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* SCALE */
+
+.balance-scale-wrap {
+  background: linear-gradient(180deg, #e8fbff 0%, #ffffff 100%);
+  border: 3px dashed #bdeeee;
+  border-radius: 34px;
+  min-height: 340px;
+  position: relative;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.balance-scale {
+  width: 620px;
+  height: 300px;
+  position: relative;
+  margin: 20px auto 0;
+}
+
+.balance-beam {
+  position: absolute;
+  width: 520px;
+  height: 16px;
+  background: var(--blue);
+  top: 78px;
+  left: 50px;
+  border-radius: 999px;
+  transform: rotate(0deg);
+  transition: transform 0.35s ease;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+.balance-beam.tilt-left {
+  transform: rotate(-8deg);
+}
+
+.balance-beam.tilt-right {
+  transform: rotate(8deg);
+}
+
+.balance-beam.balanced {
+  transform: rotate(0deg);
+}
+
+.balance-center {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background: var(--yellow);
+  border-radius: 50%;
+  left: 293px;
+  top: 68px;
+  z-index: 3;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.14);
+}
+
+.balance-stand {
+  position: absolute;
+  width: 22px;
+  height: 170px;
+  background: var(--blue);
+  left: 299px;
+  top: 90px;
+  border-radius: 999px;
+}
+
+.balance-base {
+  position: absolute;
+  width: 230px;
+  height: 30px;
+  background: var(--blue);
+  left: 195px;
+  bottom: 10px;
+  border-radius: 999px;
+}
+
+.balance-pan {
+  position: absolute;
+  width: 180px;
+  height: 95px;
+  background: white;
+  border: 6px solid var(--teal);
+  border-radius: 0 0 90px 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 900;
+  color: #333;
+  font-size: 1.7rem;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+  transition: transform 0.35s ease;
+}
+
+.left-pan {
+  left: 0;
+  top: 130px;
+}
+
+.right-pan {
+  right: 0;
+  top: 130px;
+}
+
+.balance-scale.correct .left-pan,
+.balance-scale.correct .right-pan {
+  border-color: var(--green);
+}
+
+.answer-title {
+  text-align: center;
+  font-weight: 900;
+  color: #333;
+  font-size: 1.25rem;
+  margin-bottom: 18px;
+}
+
+/* ANSWERS */
+
+.algebra-answer-area {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.algebra-answer {
+  border: none;
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 28px 16px;
+  box-shadow: 0 12px 26px rgba(0,0,0,0.10);
+  border: 2px solid #d6eeee;
+  transition: 0.25s ease;
+  cursor: pointer;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #333;
+}
+
+.algebra-answer:hover {
+  transform: translateY(-6px);
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.algebra-answer.correct {
+  background: #e8fbfb;
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.algebra-answer.wrong {
+  background: #fff0f0;
+  border-color: #e85d5d;
+  color: #e85d5d;
+}
+
+.game-message {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: #555;
+}
+
+.game-message.correct {
+  color: var(--teal);
+}
+
+.game-message.incorrect {
+  color: #e85d5d;
+}
+
+/* RESULT */
+
+.algebra-result-section {
+  display: none;
+  padding: 70px 0 10px;
+}
+
+.algebra-result-box {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+  background: white;
+  border-radius: 34px;
+  padding: 44px;
+  box-shadow: 0 14px 32px rgba(0,0,0,0.10);
+  border: 1px solid #d6eeee;
+}
+
+.result-circle {
+  width: 110px;
+  height: 110px;
+  background: var(--teal);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  font-size: 3rem;
+}
+
+.algebra-result-box > p {
+  color: var(--blue);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.algebra-result-box h2 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.algebra-result-box h3 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--teal);
+  margin-bottom: 18px;
+}
+
+#finalText {
+  max-width: 560px;
+  margin: 0 auto 28px;
+  color: #555;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ANIMATION */
+
+@keyframes floatNumber {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .algebra-game-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .algebra-hero-visual {
+    min-height: 300px;
+  }
+
+  .algebra-answer-area {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .balance-scale {
+    transform: scale(0.78);
+    transform-origin: top center;
+    height: 250px;
+  }
+
+  .balance-scale-wrap {
+    min-height: 290px;
+  }
+}
+
+@media (max-width: 768px) {
+  .algebra-game-hero {
+    padding: 34px 24px;
+  }
+
+  .algebra-board-section {
+    padding: 24px;
+  }
+
+}
+
+@media (max-width: 576px) {
+  .algebra-hero-visual {
+    display: none;
+  }
+
+  .algebra-answer-area {
+    grid-template-columns: 1fr;
+  }
+
+  .balance-scale-wrap {
+    display: none;
+  }
+
+  .algebra-result-box {
+    padding: 32px 22px;
+  }
+}

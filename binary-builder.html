@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Binary Builder | Learnify</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="binary-builder.css" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>      
+    
+    
+    <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg py-3">
+      <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.webp" alt="logo" width="150px" />
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" class="form-control" placeholder='Search "algebra games"' />
+        </div>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav nav-links ms-lg-auto me-lg-0 mt-3 mt-lg-0">
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Subjects</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="math-games.html">Math</a></li>
+                <li><a class="dropdown-item" href="#">Reading</a></li>
+                <li><a class="dropdown-item" href="#">Science</a></li>
+                <li><a class="dropdown-item" href="computer-science.html">Computer Science</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Grades</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="preschool.html">Preschool</a></li>
+                <li><a class="dropdown-item" href="grade-1.html">Grade 1</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Worksheets</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="worksheets.html">Printable Worksheets</a></li>
+                <li><a class="dropdown-item" href="#">Interactive Worksheets</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="personality-test.html">Personality Test</a></li>
+            <li class="nav-item"><a class="nav-link" href="teachers-staff.html">Teachers & Staff</a></li>
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+    
+
+  <main class="binary-game-page">
+
+
+
+    <div class="container">
+
+        <div class="breadcrumb-row">
+            <a href="index.html">All Games</a>
+            <i class="bi bi-chevron-right"></i>
+            <a href="computer-science.html">Computer Science </a>
+            <i class="bi bi-chevron-right"></i>
+            <span>Binary Builder</span>
+        </div>
+
+      <!-- HERO -->
+      <section class="binary-game-hero">
+
+        <div class="binary-game-intro">
+         
+
+          <span class="small-label">Programming game</span>
+
+          <h1>Binary Builder</h1>
+
+          <p>
+            Build the correct binary number by turning bits on and off.
+            Learn how computers use 0s and 1s to represent numbers.
+          </p>
+
+          <div class="game-settings">
+            <label for="levelSelect">Choose level:</label>
+            <select id="levelSelect">
+              <option value="easy">Easy: 4-bit numbers</option>
+              <option value="medium">Medium: 6-bit numbers</option>
+              <option value="hard">Hard: 8-bit numbers</option>
+            </select>
+          </div>
+
+          <button class="btn btn-main" id="startGameBtn">
+            Start building
+          </button>
+        </div>
+
+        <div class="binary-hero-visual">
+          <div class="code-window">
+            <div class="code-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="code-line long"></div>
+            <div class="code-line medium"></div>
+
+            <div class="binary-preview">
+              <span>1</span>
+              <span>0</span>
+              <span>1</span>
+              <span>1</span>
+            </div>
+
+            <div class="code-line short"></div>
+          </div>
+
+          <div class="floating-bit bit-one">0</div>
+          <div class="floating-bit bit-two">1</div>
+          <div class="floating-bit bit-three">01</div>
+        </div>
+
+      </section>
+
+      <!-- GAME BOARD -->
+      <section class="binary-board-section" id="gameBoardSection">
+
+      
+
+        <div class="question-box">
+          <span>Build this decimal number:</span>
+          <h2 id="targetNumberText">13</h2>
+          <p>Turn on the bits that add up to this number.</p>
+        </div>
+
+        <div class="binary-builder-area">
+
+          <div class="bit-value-row" id="bitValueRow">
+            <!-- Bit values are created with JavaScript -->
+          </div>
+
+          <div class="bit-button-row" id="bitButtonRow">
+            <!-- Bit buttons are created with JavaScript -->
+          </div>
+
+          <div class="binary-output">
+            <div>
+              <span>Your binary:</span>
+              <strong id="binaryText">0000</strong>
+            </div>
+
+            <div>
+              <span>Your value:</span>
+              <strong id="decimalValueText">0</strong>
+            </div>
+          </div>
+
+          <div class="binary-actions">
+            <button class="btn btn-light-outline" id="clearBitsBtn">
+              Clear bits
+            </button>
+
+            <button class="btn btn-main" id="checkAnswerBtn">
+              Check answer
+            </button>
+          </div>
+
+          <div class="game-message" id="gameMessage">
+            Turn bits on or off, then check your answer.
+          </div>
+
+        </div>
+
+       
+
+      </section>
+
+      <!-- RESULT -->
+      <section class="binary-result-section" id="resultSection">
+
+        <div class="binary-result-box">
+          <div class="result-circle">
+            <i class="bi bi-code-slash"></i>
+          </div>
+
+          <p>Your result</p>
+          <h2 id="finalTitle">Great building!</h2>
+          <h3 id="finalScore">Score: 0/10</h3>
+
+          <p id="finalText">
+            You practiced converting decimal numbers into binary.
+          </p>
+
+          <div class="result-buttons">
+            <button class="btn btn-main" id="playAgainBtn">
+              Play again
+            </button>
+
+            <a href="computer-science.html" class="btn btn-light-outline">
+              Back to computer science
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+
+
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5 justify-content-center">
+          <div class="col-lg-3 col-sm-6">
+            <h5>Educational Tools</h5>
+            <a href="index.html#library">Learning Library</a>
+            <a href="#">Worksheets</a>
+            <a href="math-games.html">Games</a>
+            <a href="#">Interactive Worksheets</a>
+            <a href="#">Worksheet Generator</a>
+            <a href="#">Lesson Plans</a>
+            <a href="#">Common Core Resources</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Support</h5>
+            <a href="#">Help center</a>
+            <a href="#">Pricing</a>
+            <a href="index.html#schools">Learnify  For Schools</a>
+            <a href="teachers-staff.html">Teachers & Staff</a>
+            <a href="#">Get a Quote</a>
+            <a href="#">Give Gift</a>
+            <a href="#">Redeem Gift</a>
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Connect</h5>
+            <a href="#">Blog</a>
+            <a href="#">Tell us what you think</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>About</h5>
+            <a href="#">Company</a>
+            <a href="#">Careers</a>
+            <a href="#">Affiliate Program</a>
+            <a href="#">Press</a>
+            <a href="#">Reviews</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="socials">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+        <a href="#"><i class="bi bi-pinterest"></i></a>
+      </div>
+
+      <div class="partners">
+        <div class="partner"><strong>IXL</strong><small>Personalized learning</small></div>
+        <div class="partner"><strong>Rosetta Stone</strong><small>Language learning</small></div>
+        <div class="partner"><strong>Wyzant</strong><small>Tutors for students</small></div>
+        <div class="partner"><strong>Vocabulary</strong><small>English vocabulary</small></div>
+        <div class="partner"><strong>ABCya</strong><small>Fun games for kids</small></div>
+        <div class="partner"><strong>Dictionary</strong><small>Words and learning</small></div>
+      </div>
+
+      <div>Copyright Â© 2026 Learnify , Inc. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="binary-builder.js"></script>
+
+</body>
+</html>

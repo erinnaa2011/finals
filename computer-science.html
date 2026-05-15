@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Science Resources | Learnify </title>
+
+
+  <link rel="stylesheet" href="style.css"/>
+
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.webp" alt="logo" width="150px" />
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" class="form-control" placeholder='Search "addition worksheets"' id="searchInput" />
+        </div>
+
+        <div class="d-flex align-items-center d-lg-none ms-auto me-3">
+          <a href="#" class="login-link">Log In</a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav nav-links ms-lg-auto me-lg-0 mt-3 mt-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Subjects</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="math-games.html">Math</a></li>
+               
+                <li><a class="dropdown-item" href="computer-science.html">Computer Science</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Grades</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="preschool.html">Preschool</a></li>
+                <li><a class="dropdown-item" href="grade-1.html">Grade 1</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Worksheets</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="worksheets.html">Printable Worksheets</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="personality-test.html">Personality Test</a></li>
+            <li class="nav-item"><a class="nav-link" href="teachers-staff.html">Teachers & Staff</a></li>
+          </ul>
+
+          
+        </div>
+      </div>
+    </nav>
+    
+  </header>
+
+  <main class="games-page">
+    <div class="container">
+
+      <div class="breadcrumb-row">
+        <a href="index.html">All Subjects</a>
+        <i class="bi bi-chevron-right"></i>
+        <span>Computer Science</span>
+      </div>
+
+      <div class="subtopics-box">
+        <strong>Subtopics:</strong>
+        <a href="#">Coding Basics</a>
+        <a href="#">Algorithms</a>
+        <a href="#">Sequencing</a>
+        <a href="#">Debugging</a>
+        <a href="#">Robotics</a>
+        <a href="#">Data</a>
+        <a href="#">AI</a>
+      </div>
+
+      <div class="row mt-5">
+
+        <aside class="col-lg-2 filter-sidebar">
+
+          <div class="filter-group">
+            <h5>Subjects <i class="bi bi-chevron-up"></i></h5>
+            <label><input type="radio" name="subject"> Math</label>
+            <label><input type="radio" name="subject"> Reading</label>
+            <label><input type="radio" name="subject" checked> Science</label>
+            <label><input type="radio" name="subject"> Technology</label>
+          </div>
+
+          <div class="filter-group">
+            <h5>Grade Level <i class="bi bi-chevron-up"></i></h5>
+            <div class="grade-grid">
+              <button>Pre-K</button>
+              <button>K</button>
+              <button>1st</button>
+              <button>2nd</button>
+              <button>3rd</button>
+              <button>4th</button>
+              <button>5th</button>
+              <button>6th</button>
+              <button>7th</button>
+              <button>8th</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h5>Resource Type <i class="bi bi-chevron-up"></i></h5>
+            <label><input type="radio" name="type"> Coding Game</label>
+            <label><input type="radio" name="type"> Activity</label>
+            <label><input type="radio" name="type"> Puzzle</label>
+            <label><input type="radio" name="type"> Project</label>
+          </div>
+
+          <div class="filter-group">
+            <h5>Skills <i class="bi bi-chevron-up"></i></h5>
+            <label><input type="radio" name="skill"> Problem Solving</label>
+            <label><input type="radio" name="skill"> Sequencing</label>
+            <label><input type="radio" name="skill"> Logic</label>
+            <label><input type="radio" name="skill"> Digital Citizenship</label>
+          </div>
+
+        </aside>
+
+        <section class="col-lg-10">
+
+          <div class="results-header">
+            <div>
+              <h1>Computer Science Resources</h1>
+              <p>7 results</p>
+
+              <div class="tag">
+                Computer Science
+                <i class="bi bi-x-lg"></i>
+              </div>
+            </div>
+
+            <div class="sort-box">
+              <label>Sort by:</label>
+              <select>
+                <option>Most popular</option>
+                <option>Newest</option>
+                <option>Grade level</option>
+                <option>A-Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row g-4">
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="binary-builder.html" data-game="binary-builder" aria-label="Open Binary Builder game">
+                <div class="game-card">
+                  <div class="game-img bg-blue">
+                    <span>01</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Binary Builder</h4>
+                    <p><i class="bi bi-laptop"></i> Coding Activity</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="loop-lab.html" data-game="loop-lab" aria-label="Open Loop Lab game">
+                <div class="game-card">
+                  <div class="game-img bg-green">
+                    <span>LOOP</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Loop Lab</h4>
+                    <p><i class="bi bi-arrow-repeat"></i> Sequencing Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="robot-route-planner.html" data-game="robot-route-planner" aria-label="Open Robot Route Planner game">
+                <div class="game-card">
+                  <div class="game-img bg-orange">
+                    <span>BOT</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Robot Route Planner</h4>
+                    <p><i class="bi bi-controller"></i> Logic Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="debug-quest.html" data-game="debug-quest" aria-label="Open Debug Quest game">
+                <div class="game-card">
+                  <div class="game-img bg-red">
+                    <span>BUG</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Debug Quest</h4>
+                    <p><i class="bi bi-bug"></i> Problem Solving Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="algorithm-adventure.html" data-game="algorithm-adventure" aria-label="Open Algorithm Adventure game">
+                <div class="game-card">
+                  <div class="game-img bg-purple">
+                    <span>IF</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Algorithm Adventure</h4>
+                    <p><i class="bi bi-diagram-3"></i> Logic Activity</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="data-sort-dash.html" data-game="data-sort-dash" aria-label="Open Data Sort Dash game">
+                <div class="game-card">
+                  <div class="game-img bg-sky">
+                    <span>DATA</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Data Sort Dash</h4>
+                    <p><i class="bi bi-bar-chart"></i> Data Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="ai-explorer.html" data-game="ai-explorer" aria-label="Open AI Explorer game">
+                <div class="game-card">
+                  <div class="game-img bg-violet">
+                    <span>AI</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>AI Explorer</h4>
+                    <p><i class="bi bi-cpu"></i> Technology Activity</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+          </div>
+
+            
+
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5 justify-content-center">
+          <div class="col-lg-3 col-sm-6">
+            <h5>Educational Tools</h5>
+            <a href="index.html#library">Learning Library</a>
+            <a href="#">Worksheets</a>
+            <a href="math-games.html">Games</a>
+            <a href="#">Interactive Worksheets</a>
+            <a href="#">Worksheet Generator</a>
+            <a href="#">Lesson Plans</a>
+            <a href="#">Common Core Resources</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Support</h5>
+            <a href="#">Help center</a>
+            <a href="#">Pricing</a>
+            <a href="index.html#schools">Learnify  For Schools</a>
+            <a href="teachers-staff.html">Teachers & Staff</a>
+            <a href="#">Get a Quote</a>
+            <a href="#">Give Gift</a>
+            <a href="#">Redeem Gift</a>
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Connect</h5>
+            <a href="#">Blog</a>
+            <a href="#">Tell us what you think</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>About</h5>
+            <a href="#">Company</a>
+            <a href="#">Careers</a>
+            <a href="#">Affiliate Program</a>
+            <a href="#">Press</a>
+            <a href="#">Reviews</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="socials">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+        <a href="#"><i class="bi bi-pinterest"></i></a>
+      </div>
+
+      <div class="partners">
+        <div class="partner"><strong>IXL</strong><small>Personalized learning</small></div>
+        <div class="partner"><strong>Rosetta Stone</strong><small>Language learning</small></div>
+        <div class="partner"><strong>Wyzant</strong><small>Tutors for students</small></div>
+        <div class="partner"><strong>Vocabulary</strong><small>English vocabulary</small></div>
+        <div class="partner"><strong>ABCya</strong><small>Fun games for kids</small></div>
+        <div class="partner"><strong>Dictionary</strong><small>Words and learning</small></div>
+      </div>
+
+      <div>Copyright Â© 2026 Learnify , Inc. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const searchInput = document.getElementById("searchInput");
+
+    searchInput.addEventListener("keydown", function(event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+
+        if (searchInput.value.trim() === "") {
+          alert("Please type a computer science resource to search.");
+        } else {
+          alert("Searching for: " + searchInput.value);
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>

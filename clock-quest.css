@@ -1,0 +1,462 @@
+/* CLOCK QUEST GAME */
+
+.clock-game-page {
+  padding: 30px 0 80px;
+  background: linear-gradient(180deg, #ffffff 0%, #e8fbff 100%);
+}
+
+/* HERO */
+
+.clock-game-hero {
+  margin-top: 35px;
+  background: linear-gradient(135deg, #e8fbff 0%, #fff7d7 100%);
+  border-radius: 38px;
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.clock-game-hero::before {
+  content: "";
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  background: #ffdcd2;
+  border-radius: 50%;
+  right: -90px;
+  top: -90px;
+}
+
+.clock-game-intro {
+  position: relative;
+  z-index: 2;
+}
+
+.clock-game-intro h1 {
+  font-size: clamp(2.5rem, 5vw, 4.3rem);
+  font-weight: 900;
+  color: #3f3f3f;
+  margin: 16px 0;
+}
+
+.clock-game-intro p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #555;
+  line-height: 1.5;
+  max-width: 620px;
+  margin-bottom: 26px;
+}
+
+.game-settings {
+  margin-bottom: 24px;
+}
+
+.game-settings label {
+  display: block;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.game-settings select {
+  width: 100%;
+  max-width: 390px;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 18px;
+  font-weight: 800;
+  color: #555;
+  background: white;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+/* HERO CLOCK */
+
+.clock-hero-visual {
+  position: relative;
+  min-height: 340px;
+  z-index: 2;
+}
+
+.hero-clock {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  background: white;
+  border: 12px solid var(--teal);
+  border-radius: 50%;
+  right: 70px;
+  top: 38px;
+  box-shadow: 0 18px 36px rgba(0,0,0,0.14);
+}
+
+.clock-number {
+  position: absolute;
+  font-weight: 900;
+  color: #333;
+  font-size: 1.4rem;
+}
+
+.n12 {
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.n3 {
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.n6 {
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.n9 {
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hero-hour-hand,
+.hero-minute-hand,
+.hour-hand,
+.minute-hand {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform-origin: bottom center;
+  border-radius: 999px;
+}
+
+.hero-hour-hand {
+  width: 10px;
+  height: 75px;
+  background: var(--blue);
+  transform: translateX(-50%) rotate(95deg);
+}
+
+.hero-minute-hand {
+  width: 7px;
+  height: 98px;
+  background: var(--teal);
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.clock-center {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: #ffd91a;
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.floating-time {
+  position: absolute;
+  background: white;
+  color: var(--blue);
+  font-weight: 900;
+  border-radius: 999px;
+  padding: 13px 22px;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+}
+
+.time-one {
+  left: 35px;
+  top: 60px;
+  transform: rotate(-8deg);
+}
+
+.time-two {
+  right: 35px;
+  bottom: 35px;
+  transform: rotate(7deg);
+}
+
+/* GAME BOARD */
+
+.clock-board-section {
+  display: none;
+  margin-top: 55px;
+  background: white;
+  border-radius: 34px;
+  padding: 36px;
+  box-shadow: 0 14px 32px rgba(20, 196, 200, 0.10);
+  border: 1px solid #d6eeee;
+}
+
+.clock-top-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.game-stat {
+  background: #f7f9fc;
+  border-radius: 20px;
+  padding: 18px;
+  text-align: center;
+}
+
+.game-stat span {
+  display: block;
+  font-weight: 900;
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.game-stat strong {
+  color: var(--blue);
+  font-size: 1.7rem;
+  font-weight: 900;
+}
+
+/* QUESTION */
+
+.question-box {
+  text-align: center;
+  background: linear-gradient(135deg, #ffdcd2 0%, #e8fbff 100%);
+  border-radius: 28px;
+  padding: 28px 20px;
+  margin-bottom: 30px;
+}
+
+.question-box span {
+  color: var(--blue);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.question-box h2 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 900;
+  color: #333;
+  margin: 8px 0 0;
+}
+
+.question-box p {
+  margin: 8px 0 0;
+  font-weight: 900;
+  color: #555;
+  font-size: 1.2rem;
+}
+
+/* CLOCK ANSWERS */
+
+.clock-answer-area {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.clock-answer {
+  border: none;
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 24px 16px;
+  box-shadow: 0 12px 26px rgba(0,0,0,0.10);
+  border: 2px solid #d6eeee;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.clock-answer:hover {
+  transform: translateY(-6px);
+  border-color: var(--teal);
+}
+
+.clock-answer.correct {
+  background: #e8fbfb;
+  border-color: var(--teal);
+}
+
+.clock-answer.wrong {
+  background: #fff0f0;
+  border-color: #e85d5d;
+}
+
+.mini-clock {
+  width: 150px;
+  height: 150px;
+  background: white;
+  border: 8px solid var(--teal);
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  position: relative;
+  box-shadow: inset 0 0 0 4px #f7f9fc;
+}
+
+.mini-clock .clock-number {
+  font-size: 0.9rem;
+}
+
+.hour-hand {
+  width: 8px;
+  height: 43px;
+  background: var(--blue);
+  transform: translateX(-50%) rotate(var(--hour-angle));
+}
+
+.minute-hand {
+  width: 5px;
+  height: 58px;
+  background: var(--teal);
+  transform: translateX(-50%) rotate(var(--minute-angle));
+}
+
+.mini-clock .clock-center {
+  width: 16px;
+  height: 16px;
+}
+
+.clock-answer h4 {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #333;
+  margin: 0;
+}
+
+.game-message {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: #555;
+}
+
+.game-message.correct {
+  color: var(--teal);
+}
+
+.game-message.incorrect {
+  color: #e85d5d;
+}
+
+/* RESULT */
+
+.clock-result-section {
+  display: none;
+  padding: 70px 0 10px;
+}
+
+.clock-result-box {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+  background: white;
+  border-radius: 34px;
+  padding: 44px;
+  box-shadow: 0 14px 32px rgba(0,0,0,0.10);
+  border: 1px solid #d6eeee;
+}
+
+.result-circle {
+  width: 110px;
+  height: 110px;
+  background: var(--teal);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  font-size: 3rem;
+}
+
+.clock-result-box > p {
+  color: var(--blue);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.clock-result-box h2 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.clock-result-box h3 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--teal);
+  margin-bottom: 18px;
+}
+
+#finalText {
+  max-width: 560px;
+  margin: 0 auto 28px;
+  color: #555;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .clock-game-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .clock-hero-visual {
+    min-height: 300px;
+  }
+
+  .clock-answer-area {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .clock-game-hero {
+    padding: 34px 24px;
+  }
+
+  .clock-board-section {
+    padding: 24px;
+  }
+
+  .clock-top-bar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .clock-hero-visual {
+    display: none;
+  }
+
+  .clock-answer-area {
+    grid-template-columns: 1fr;
+  }
+
+  .clock-result-box {
+    padding: 32px 22px;
+  }
+}

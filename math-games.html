@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Games | Learnify </title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+
+  
+</head>
+
+<body>
+
+  <!-- SAME NAVBAR AS HOME PAGE -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.webp" alt="logo" width="150px" />
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="search-box">
+          <i class="bi bi-search"></i>
+          <input type="text" class="form-control" placeholder='Search "addition worksheets"' id="searchInput" />
+        </div>
+
+        <div class="d-flex align-items-center d-lg-none ms-auto me-3">
+          <a href="#" class="login-link">Log In</a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav nav-links ms-lg-auto me-lg-0 mt-3 mt-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Subjects</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="math-games.html">Math</a></li>
+               
+                <li><a class="dropdown-item" href="computer-science.html">Computer Science</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Grades</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="preschool.html">Preschool</a></li>
+                <li><a class="dropdown-item" href="grade-1.html">Grade 1</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Worksheets</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="worksheets.html">Printable Worksheets</a></li>
+                
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="personality-test.html">Personality Test</a></li>
+            <li class="nav-item"><a class="nav-link" href="teachers-staff.html">Teachers & Staff</a></li>
+          </ul>
+
+          
+        </div>
+      </div>
+    </nav>
+    
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="games-page">
+
+    <div class="container">
+
+      <!-- BREADCRUMB -->
+      <div class="breadcrumb-row">
+        <a href="index.html">All Subjects</a>
+        <i class="bi bi-chevron-right"></i>
+        <span>Math Games</span>
+      </div>
+
+      <!-- SUBTOPICS BAR -->
+      <div class="subtopics-box">
+        <strong>Subtopics:</strong>
+        <a href="#">Addition</a>
+        <a href="#">Subtraction</a>
+        <a href="#">Multiplication</a>
+        <a href="#">Division</a>
+        <a href="#">Fractions</a>
+        <a href="#">Decimals</a>
+        <a href="#">Geometry</a>
+        <a href="#">Measurement</a>
+        <a href="#">Time and Money</a>
+        <a href="#">Algebra</a>
+        <a href="#">Statistics</a>
+        <a href="#">Math Puzzles</a>
+      </div>
+
+      <div class="row mt-5">
+
+        <!-- LEFT FILTER SIDEBAR -->
+        <aside class="col-lg-2 filter-sidebar">
+
+          <div class="filter-group">
+            <h5>Subjects <i class="bi bi-chevron-up"></i></h5>
+            <label><input type="radio" name="subject" checked> Math</label>
+            <label><input type="radio" name="subject"> Reading</label>
+            <label><input type="radio" name="subject"> Science</label>
+            <label><input type="radio" name="subject"> Social Studies</label>
+          </div>
+
+          <div class="filter-group">
+            <h5>Grade Level <i class="bi bi-chevron-up"></i></h5>
+            <div class="grade-grid">
+              <button>Pre-K</button>
+              <button>K</button>
+              <button>1st</button>
+              <button>2nd</button>
+              <button>3rd</button>
+              <button>4th</button>
+              <button>5th</button>
+              <button>6th</button>
+              <button>7th</button>
+              <button>8th</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h5>Game Type <i class="bi bi-chevron-up"></i></h5>
+            <label><input type="radio" name="type"> Puzzle</label>
+            <label><input type="radio" name="type"> Adventure</label>
+            <label><input type="radio" name="type"> Quiz</label>
+            <label><input type="radio" name="type"> Strategy</label>
+          </div>
+
+          <div class="filter-group">
+            <h5>Skills <i class="bi bi-chevron-up"></i></h5>
+            <label><input type="radio" name="skill"> Counting</label>
+            <label><input type="radio" name="skill"> Fractions</label>
+            <label><input type="radio" name="skill"> Multiplication</label>
+            <label><input type="radio" name="skill"> Geometry</label>
+          </div>
+
+        </aside>
+
+        <!-- GAME CARDS -->
+        <section class="col-lg-10">
+
+          <div class="results-header">
+            <div>
+              <h1>Math Games</h1>
+              <p>428 results</p>
+
+              <div class="tag">
+                Math Games
+                <i class="bi bi-x-lg"></i>
+              </div>
+            </div>
+
+            <div class="sort-box">
+              <label>Sort by:</label>
+              <select>
+                <option>Most popular</option>
+                <option>Newest</option>
+                <option>Grade level</option>
+                <option>A-Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="number-bubble-pop.html" data-game="number-bubble-pop" aria-label="Open Number Bubble Pop game">
+                <div class="game-card">
+                  <div class="game-img bg-purple">
+                    <span>123</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Number Bubble Pop</h4>
+                    <p><i class="bi bi-controller"></i> Counting Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="addition-rocket-race.html" data-game="addition-rocket-race" aria-label="Open Addition Rocket Race game">
+                <div class="game-card">
+                  <div class="game-img bg-orange">
+                    <span>+</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Addition Rocket Race</h4>
+                    <p><i class="bi bi-controller"></i> Addition Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="times-table-galaxy.html" data-game="times-table-galaxy" aria-label="Open Times Table Galaxy game">
+                <div class="game-card">
+                  <div class="game-img bg-green">
+                    <span>&times;</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Times Table Galaxy</h4>
+                    <p><i class="bi bi-controller"></i> Multiplication Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="fraction-pancake-flip.html" data-game="fraction-pancake-flip" aria-label="Open Fraction Pancake Flip game">
+                <div class="game-card">
+                  <div class="game-img bg-pink">
+                    <span>&frac12;</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Fraction Pancake Flip</h4>
+                    <p><i class="bi bi-controller"></i> Fractions Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="clock-quest.html" data-game="clock-quest" aria-label="Open Clock Quest game">
+                <div class="game-card">
+                  <div class="game-img bg-blue">
+                    <span>&deg;</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Clock Quest</h4>
+                    <p><i class="bi bi-controller"></i> Time Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="shape-sorter.html" data-game="shape-sorter" aria-label="Open Shape Sorter game">
+                <div class="game-card">
+                  <div class="game-img bg-mint">
+                    <span>&#9651;</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Shape Sorter</h4>
+                    <p><i class="bi bi-controller"></i> Geometry Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="division-treasure-hunt.html" data-game="division-treasure-hunt" aria-label="Open Division Treasure Hunt game">
+                <div class="game-card">
+                  <div class="game-img bg-red">
+                    <span>&divide;</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Division Treasure Hunt</h4>
+                    <p><i class="bi bi-controller"></i> Division Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="decimal-dash.html" data-game="decimal-dash" aria-label="Open Decimal Dash game">
+                <div class="game-card">
+                  <div class="game-img bg-sky">
+                    <span>0.5</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Decimal Dash</h4>
+                    <p><i class="bi bi-controller"></i> Decimal Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-xl-3 col-md-4 col-sm-6">
+              <a class="game-link" href="algebra-balance.html" data-game="algebra-balance" aria-label="Open Algebra Balance game">
+                <div class="game-card">
+                  <div class="game-img bg-lime">
+                    <span>=</span>
+                  </div>
+                  <div class="game-body">
+                    <h4>Algebra Balance</h4>
+                    <p><i class="bi bi-controller"></i> Algebra Game</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+          </div>
+
+         
+
+      
+
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- SAME FOOTER AS HOME PAGE -->
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5 justify-content-center">
+          <div class="col-lg-3 col-sm-6">
+            <h5>Educational Tools</h5>
+            <a href="index.html#library">Learning Library</a>
+            <a href="#">Worksheets</a>
+            <a href="math-games.html">Games</a>
+            <a href="#">Interactive Worksheets</a>
+            <a href="#">Worksheet Generator</a>
+            <a href="#">Lesson Plans</a>
+            <a href="#">Common Core Resources</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Support</h5>
+            <a href="#">Help center</a>
+            <a href="#">Pricing</a>
+            <a href="index.html#schools">Learnify  For Schools</a>
+            <a href="teachers-staff.html">Teachers & Staff</a>
+            <a href="#">Get a Quote</a>
+            <a href="#">Give Gift</a>
+            <a href="#">Redeem Gift</a>
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>Connect</h5>
+            <a href="#">Blog</a>
+            <a href="#">Tell us what you think</a>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <h5>About</h5>
+            <a href="#">Company</a>
+            <a href="#">Careers</a>
+            <a href="#">Affiliate Program</a>
+            <a href="#">Press</a>
+            <a href="#">Reviews</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="socials">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+        <a href="#"><i class="bi bi-pinterest"></i></a>
+      </div>
+
+      <div class="partners">
+        <div class="partner"><strong>IXL</strong><small>Personalized learning</small></div>
+        <div class="partner"><strong>Rosetta Stone</strong><small>Language learning</small></div>
+        <div class="partner"><strong>Wyzant</strong><small>Tutors for students</small></div>
+        <div class="partner"><strong>Vocabulary</strong><small>English vocabulary</small></div>
+        <div class="partner"><strong>ABCya</strong><small>Fun games for kids</small></div>
+        <div class="partner"><strong>Dictionary</strong><small>Words and learning</small></div>
+      </div>
+
+      <div>Copyright Â© 2026 Learnify , Inc. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const searchInput = document.getElementById("searchInput");
+
+    searchInput.addEventListener("keydown", function(event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+
+        if (searchInput.value.trim() === "") {
+          alert("Please type a math game to search.");
+        } else {
+          alert("Searching for: " + searchInput.value);
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
